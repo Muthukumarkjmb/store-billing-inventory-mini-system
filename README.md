@@ -115,3 +115,6 @@ Exact AI prompts must be preserved in chronological order under `/prompts`. `pro
 - Low stock means `stock_quantity < LOW_STOCK_THRESHOLD`.
 - The included billing UI is intentionally lightweight and uses the REST API.
 - Authentication and authorization were not specified in the assignment and are not included in this assessment starter.
+=======
+# store-billing-inventory-mini-system
+Build a small Laravel application that lets a retail counter record customer orders against a product catalog and keep stock in sync.
