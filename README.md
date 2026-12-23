@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Store Order & Inventory Management
 
 A Laravel 12 starter implementation for the Mallow Technologies Laravel Developer Mini Task.
@@ -119,4 +118,3 @@ Exact AI prompts must be preserved in chronological order under `/prompts`. `pro
 =======
 # store-billing-inventory-mini-system
 Build a small Laravel application that lets a retail counter record customer orders against a product catalog and keep stock in sync.
->>>>>>> 91f19f79fa4d0daa547f890b2f9f233339efbbaf
